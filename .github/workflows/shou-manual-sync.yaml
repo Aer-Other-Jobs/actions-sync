@@ -3,9 +3,9 @@ name: Mirror SHOU-Online-Manual repository to Gitea
 on:
   workflow_dispatch:
 
-  schedule:
-    - cron: "0 6 */2 * *" # At 06:00 UTC every second day
-      timezone: 'Asia/Shanghai'
+  # schedule:
+  #   - cron: "0 6 */2 * *" # At 06:00 UTC every second day
+  #     timezone: 'Asia/Shanghai'
 
 permissions:
   contents: read
